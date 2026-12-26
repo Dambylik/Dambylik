@@ -1,63 +1,31 @@
-<img align="center"  width="900" height="200" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3N0NTY5aGpuajVyMzR4ZmVzbDNrbDNqYWNsNHExc3R1dGRhbWRkYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gkCgDZHywXa6Y/giphy.gif" />
-<br/>
+<h1 align="center">Hi, I’m Olga Kapshai 👋</h1>
+<p align="center"><strong>AI engineer &amp; project manager</strong> · Paris, France</p>
+<p align="center">
+  <a href="https://dambylik.github.io/portfolio/"><strong>Explore my portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/olga-kapshai/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:olgakapshai@protonmail.com">Email</a>
+</p>
 
-<h1 align="center"> 👋<strong>Hi, I’m Olga Kapshai</strong> </h1>
+I build and evaluate AI systems for tasks like finding sensitive information in text and answering questions by voice. One question I keep coming back to is **what happens when the model gets it wrong?**
 
-# 👩‍💻 Software Engineer | Ex-International Project Manager
+At **Hexagone AI**, a missed name could leave personal information exposed. I fine-tuned a named entity recognition model with LoRA and automated validation, improving recall from **82% to 96%** on our evaluation set.
 
-Après 8 années riches en gestion de projets internationaux dans des secteurs exigeants (biotech, cosmétique, luxe), je me consacre aujourd'hui pleinement au développement logiciel.
+At **AIMIGO**, I built data pipelines for retrieval, prototyped a voice assistant and used MLflow to track how changes affected model and agent performance.
 
----
+## From managing projects to building models
 
-## 🧩 Ce qui me distingue
+Before writing software, I coordinated product launches across international teams in cosmetics and worked with R&D and production teams in biotech. I still draw on that experience when I sit down with users, decide what to measure and explain where a model falls short.
 
-- 🔀 **Profil hybride tech / métier** : capable de faire le pont entre besoins utilisateurs et solutions logicielles
-- 📚 **Sens de la pédagogie** : j’adore documenter, expliquer, former
-- 🤝 **Esprit produit & coordination** : habituée aux projets complexes, multi-acteurs et multi-pays
+I’m now studying **data architecture at 42 Paris**. On GitHub, I like to take a technique apart and implement it myself. Here are a few places to start.
 
----
-## 🚀 Focus & Intérêts Actuels
+## Selected projects
 
-- Machine Learning & IA : Expérimentation sur le fine-tuning de modèles, les stratégies de décodage et l'apprentissage par renforcement.
-- Architecture Full-Stack : Conception d'applications robustes, gestion de bases de données et intégration de flux d'authentification.
+| Project | Question I explored | Tools |
+| --- | --- | --- |
+| [Decoding EEG signals](https://github.com/Dambylik/42_total_perspective_vortex) | Can a classifier tell which hand someone imagined moving? | MNE, scikit-learn |
+| [MiniLLM Lab](https://github.com/Dambylik/MiniLLM-Lab) | How can I inspect a small language model’s vocabulary and run inference? | PyTorch, Hugging Face |
+| [Learn2Slither](https://github.com/Dambylik/42_Learn2Slither) | Can a snake learn to play through trial and error? | Python, Q-learning |
+| [Exploring student grades](https://github.com/Dambylik/42_dslr) | Which grades help predict a student’s Hogwarts house? | Data visualization, logistic regression |
+| [Neural network from scratch](https://github.com/Dambylik/42_multilayer-perceptron) | How does a network learn to classify samples using only matrix operations? | NumPy, Matplotlib |
 
----
-
-## 💬 Parlons peu, parlons impact
-
-> “Je ne code pas pour coder. Je code pour résoudre.”  
-> Mon moteur, c’est de rendre la technologie accessible, utile et fiable pour les vrais utilisateurs.
-
----
-
-📫 **Contactez-moi :**  
-LinkedIn → [linkedin.com/in/olga-kapshai](https://linkedin.com/in/olga-kapshai)  
-Email → olgakapshai@protonmail.com  
-
----
-
-<!-- Sources:
-How to do README: https://www.sitepoint.com/github-profile-readme/
-SVG - Animate Header: https://github.com/brunotacca/brunotacca/tree/main
-Badges: 
-Icons: 
-  - https://github.com/devicons/devicon/
-  - https://skillicons.dev/
-Typing SVG: https://readme-typing-svg.herokuapp.com/demo/
-Stats: https://github.com/DenverCoder1/github-readme-streak-stats
-Stats Demo site: https://streak-stats.demolab.com/demo/
-Langs Stats: https://github.com/anuraghazra/github-readme-stats
--->
-
-##
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Down+the+rabbit+hole...)](https://git.io/typing-svg) <img align='right' src="https://profile-counter.glitch.me/Dambylik/count.svg" alt="">
-
-<!---
-https://giphy.com/
-https://readme-typing-svg.herokuapp.com/demo/
-https://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20
-https://github.com/kittinan/spotify-github-profile
-https://github.com/anuraghazra/github-readme-stats
-
-
---->
+[See all six projects and my professional experience →](https://dambylik.github.io/portfolio/#projects)
