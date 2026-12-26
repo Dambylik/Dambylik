@@ -6,11 +6,12 @@
   <a href="mailto:olgakapshai@protonmail.com">Email</a>
 </p>
 
-I build and evaluate AI systems for tasks like finding sensitive information in text and answering questions by voice. One question I keep coming back to is **what happens when the model gets it wrong?**
+## Hackathon awards
 
-At **Hexagone AI**, a missed name could leave personal information exposed. I fine-tuned a named entity recognition model with LoRA and automated validation, improving recall from **82% to 96%** on our evaluation set.
-
-At **AIMIGO**, I built data pipelines for retrieval, prototyped a voice assistant and used MLflow to track how changes affected model and agent performance.
+- 🥇 **1st place · Croix-Rouge “IA & Crise”** — A training platform for first responders built with Mistral AI and retrieval-augmented generation (RAG).
+- 🏆 **Jury Prize · IA & Santé des Femmes** — An app that analyzes medical test results in the context of each patient’s health.
+- 🥉 **3rd place · Google Data Center Hardware** — Solved technical challenges involving data center infrastructure.
+- 🗳️ **Audience Prize · Hack the Gap** — A project to break the silence around the exploitation of migrant workers.
 
 ## From managing projects to building models
 
