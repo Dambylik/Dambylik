@@ -6,18 +6,18 @@
   <a href="mailto:olgakapshai@protonmail.com">Email</a>
 </p>
 
+## From managing projects to building models
+
+Before writing software, I coordinated product launches across international teams in cosmetics and worked with R&D and production teams in biotech. I still draw on that experience when I sit down with users, decide what to measure and explain where a model falls short.
+
+I’m now studying **data architecture at 42 Paris**. On GitHub, I like to take a technique apart and implement it myself. Here are a few places to start.
+
 ## Hackathon awards
 
 - 🥇 **1st place · Croix-Rouge “IA & Crise”** — A training platform for first responders built with Mistral AI and retrieval-augmented generation (RAG).
 - 🏆 **Jury Prize · IA & Santé des Femmes** — An app that analyzes medical test results in the context of each patient’s health.
 - 🥉 **3rd place · Google Data Center Hardware** — Solved technical challenges involving data center infrastructure.
 - 🗳️ **Audience Prize · Hack the Gap** — A project to break the silence around the exploitation of migrant workers.
-
-## From managing projects to building models
-
-Before writing software, I coordinated product launches across international teams in cosmetics and worked with R&D and production teams in biotech. I still draw on that experience when I sit down with users, decide what to measure and explain where a model falls short.
-
-I’m now studying **data architecture at 42 Paris**. On GitHub, I like to take a technique apart and implement it myself. Here are a few places to start.
 
 ## Selected projects
 
